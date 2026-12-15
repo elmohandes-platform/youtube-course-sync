@@ -1,0 +1,22 @@
+{
+  "stages": [
+    {
+      "id": "grade-7",
+      "title": "Grade 7",
+      "group": "Middle school",
+      "sections": [
+        { "title": "Algebra", "playlist": "https://www.youtube.com/playlist?list=PLxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" },
+        { "title": "Geometry", "playlist": "PLyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy" }
+      ]
+    },
+    {
+      "id": "grade-8",
+      "title": "Grade 8",
+      "group": "Middle school",
+      "sections": [
+        { "title": "Algebra", "playlist": "PLzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz" }
+      ]
+    }
+  ],
+  "strip_title_prefixes": ["Unit 1:", "Unit 2:"]
+}

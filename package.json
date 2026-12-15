@@ -1,0 +1,21 @@
+{
+  "name": "youtube-course-sync",
+  "version": "0.1.0",
+  "description": "Turn YouTube playlists into a static course file (sections and lessons), with an optional Supabase sync.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "sync": "node src/cli.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "youtube",
+    "playlist",
+    "course",
+    "static-site",
+    "supabase"
+  ]
+}
