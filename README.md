@@ -128,7 +128,7 @@ Rows are upserted on `lesson_id`, so repeated runs update instead of duplicating
 2. `node src/cli.js`
 3. commits `data.json` if it changed
 
-Add `YOUTUBE_API_KEY` as a repository secret. Add the two Supabase secrets only if you want the database step in CI. No other setup is needed.
+Add `YOUTUBE_API_KEY` as a repository secret. Add the two Supabase secrets only if you want the database step in CI. No other setup is needed. Until the key exists the workflow runs, prints a reminder, and exits cleanly instead of failing.
 
 ## Notes and limits
 

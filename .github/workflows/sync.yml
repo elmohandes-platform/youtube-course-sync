@@ -30,7 +30,13 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: node src/cli.js
+        run: |
+          if [ -z "$YOUTUBE_API_KEY" ]; then
+            echo "No YOUTUBE_API_KEY secret is set yet, so there is nothing to sync."
+            echo "Add it under Settings > Secrets and variables > Actions."
+            exit 0
+          fi
+          node src/cli.js
 
       - name: Commit data.json when it changed
         run: |
